@@ -1,0 +1,48 @@
+/*
+Theme Name:   Kajzer i Kita Child
+Template:     twentytwentyone
+Description:  Motyw potomny do MP2 (CMS lab, CDV) – Kajzer i Kita
+Author:       Patryk Konrady
+Version:      1.0.0
+Requires PHP: 7.4
+License:      GNU General Public License v2 or later
+Text Domain:  kajzerikita-child
+*/
+
+:root {
+  --kk-accent: #1b5e20;
+  --kk-accent-dark: #144a18;
+  --kk-text: #1a1a1a;
+  --kk-border: #d0d7d1;
+}
+
+/* Zmiana koloru linków i kroju nagłówków (spójnie z MP1 / L4) */
+a {
+  color: var(--kk-accent);
+}
+
+a:hover {
+  color: var(--kk-accent-dark);
+}
+
+h1, h2, h3, h4, h5, h6,
+.entry-title,
+.site-title {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+
+/* Wyróżnienie szablonu page-o-nas.php (G2) */
+.kk-o-nas .kk-company-info {
+  margin-top: 2rem;
+  padding: 1rem 1.25rem;
+  border-left: 4px solid var(--kk-accent);
+  background: #f4f7f4;
+}
+
+/* Notka pod pojedynczym wpisem (G3) */
+.kk-note {
+  margin-top: 2rem;
+  padding: 0.75rem 1rem;
+  border-top: 2px solid var(--kk-border);
+  font-style: italic;
+}
